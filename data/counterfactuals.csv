@@ -1,0 +1,21 @@
+contrast,metric,window,arm,reference,reported_value,unit
+Far − near first delivery,first_intake_m3,natural,SPACE_FAR,SPACE_NEAR,+0.00,m3
+Far − near first delivery,first_intake_m3,modern,SPACE_FAR,SPACE_NEAR,+0.00,m3
+Far − near arrival efficiency (pp),dispatch_cohort_arrival_efficiency_pct,natural,SPACE_FAR,SPACE_NEAR,-2.00,percentage points
+Far − near arrival efficiency (pp),dispatch_cohort_arrival_efficiency_pct,modern,SPACE_FAR,SPACE_NEAR,-2.00,percentage points
+Far − near shortage,shortage_m3,natural,SPACE_FAR,SPACE_NEAR,+215511780.82,m3
+Far − near shortage,shortage_m3,modern,SPACE_FAR,SPACE_NEAR,+94520797.22,m3
+"Native − flat inlet phase, shortage",shortage_m3,natural,BOUNDARY_SEASONAL_FLAT,BOUNDARY_FLAT_FLAT,0.00,m3
+"Native − flat inlet phase, shortage",shortage_m3,modern,BOUNDARY_SEASONAL_FLAT,BOUNDARY_FLAT_FLAT,0.00,m3
+"Seasonal − flat demand, shortage",shortage_m3,natural,BOUNDARY_SEASONAL_SEASONAL,BOUNDARY_SEASONAL_FLAT,-448212.40,m3
+"Seasonal − flat demand, shortage",shortage_m3,modern,BOUNDARY_SEASONAL_SEASONAL,BOUNDARY_SEASONAL_FLAT,-2233.89,m3
+"Seasonal − flat demand, shortage days",shortage_days,natural,BOUNDARY_SEASONAL_SEASONAL,BOUNDARY_SEASONAL_FLAT,-888,days
+"Seasonal − flat demand, shortage days",shortage_days,modern,BOUNDARY_SEASONAL_SEASONAL,BOUNDARY_SEASONAL_FLAT,-406,days
+Annual terminal pooling bias,sum_annual_pooled_use_bias_m3,natural,BOUNDARY_SEASONAL_SEASONAL,,0.00,m3
+Annual terminal pooling bias,sum_annual_pooled_use_bias_m3,modern,BOUNDARY_SEASONAL_SEASONAL,,0.00,m3
+Annual raw-intake substitution bias,sum_annual_intake_proxy_use_bias_m3,natural,BOUNDARY_SEASONAL_SEASONAL,,+54102883.49,m3
+Annual raw-intake substitution bias,sum_annual_intake_proxy_use_bias_m3,modern,BOUNDARY_SEASONAL_SEASONAL,,+23629804.62,m3
+"Engineering effect under shifted demand, shortage",shortage_m3,natural,STRUCT_CONTROL_SHIFT,STRUCT_BASE_SHIFT,-2351883.39,m3
+"Engineering effect under shifted demand, shortage",shortage_m3,modern,STRUCT_CONTROL_SHIFT,STRUCT_BASE_SHIFT,-5868.02,m3
+"Engineering effect under shifted demand, shortage days",shortage_days,natural,STRUCT_CONTROL_SHIFT,STRUCT_BASE_SHIFT,+397,days
+"Engineering effect under shifted demand, shortage days",shortage_days,modern,STRUCT_CONTROL_SHIFT,STRUCT_BASE_SHIFT,+181,days

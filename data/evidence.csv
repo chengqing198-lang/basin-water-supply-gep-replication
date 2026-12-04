@@ -1,0 +1,6 @@
+control,support,scope
+Natural forcing,"Terrain, land cover, reanalysis and ET products",L1 process input and proxy checks
+Intake and terminal,"Public engineering structure, partial reports and county totals",L1 bridge bounds. L4 observed delivery pending
+Local hydrology and loads,"Event reports, reconstructions and optical proxies",Independent daily Q and matched SSC/TN with Q pending
+Donor discharge,34 admitted USGS NWIS stations,L2 donor validation on the held-out support
+Cost and valuation,Issuer costs and sparse industry VA anchors,Conditional ΔVA. Formal CC is NOT_ESTIMABLE

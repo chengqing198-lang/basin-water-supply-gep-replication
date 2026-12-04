@@ -1,0 +1,8 @@
+comparison,paired_months,possible_months,pearson_r,spearman_rho
+618 PML ET vs M0 AET,120,132,0.846,0.848
+618 PML ET vs M0 AET anomalies,120,132,0.141,0.228
+618 P − PML ET vs M0 runoff,120,132,0.825,0.591
+Qiandao Lake S2 water fraction vs M0 stock,76,84,-0.055,-0.199
+Qiandao Lake JRC water fraction vs M0 stock,60,84,0.462,0.222
+"618 erosivity vs NDTI, same month",82,84,0.142,0.130
+618 erosivity leads NDTI by one month,81,83,-0.222,-0.151

@@ -1,0 +1,28 @@
+{
+  "rule": "abs(R) <= atol + rtol * max(1 m3, start + input)",
+  "tolerances": {
+    "atol": 0.001,
+    "rtol": 1e-08
+  },
+  "global_equation": "start + external input = end + loss (incl. net use) + export + residual",
+  "first_crossing_equation": "opening NOT_YET_CROSSED + new NOT_YET_CROSSED = first delivery + pre-delivery loss + NOT_YET_CROSSED export + closing NOT_YET_CROSSED + residual",
+  "modern_daily_raw_records_equal_natural_slice": true,
+  "independent_observation_validation": "DATA_GAP",
+  "daily_maxima": {
+    "global": {
+      "rows": 87660,
+      "max_absolute_residual_m3": 1.605600118637085e-06,
+      "max_tolerance_utilization": 4.53022159630071e-08
+    },
+    "first_crossing": {
+      "rows": 87660,
+      "max_absolute_residual_m3": 1.9073486328125e-06,
+      "max_tolerance_utilization": 4.802133703570466e-08
+    },
+    "node": {
+      "rows": 648667,
+      "max_absolute_residual_m3": 1.019798219203949e-06,
+      "max_tolerance_utilization": 5.197025253235421e-08
+    }
+  }
+}

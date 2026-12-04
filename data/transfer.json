@@ -1,0 +1,187 @@
+{
+  "evidence": "PUB_CROSS_BASIN_TRANSFER_NOT_LOCAL_L2",
+  "monthly_comparisons": {
+    "frozen_m0_mm": {
+      "P_ERA5_minus_ET_PML": {
+        "months": 120,
+        "pearson_r": 0.8254717246527344,
+        "spearman_rho": 0.5914021807069935,
+        "mean_monthly_bias_mm": -7.1413660584243726,
+        "total_paired_bias_mm": -856.9639270109255,
+        "relative_total_bias_pct": -7.397847312593897
+      },
+      "PIB_monthly_inflow_inclusion": {
+        "C0": {
+          "months": 132,
+          "inside": 132,
+          "fraction": 1.0,
+          "percent": 100.0
+        },
+        "C1": {
+          "months": 132,
+          "inside": 132,
+          "fraction": 1.0,
+          "percent": 100.0
+        },
+        "C2": {
+          "months": 132,
+          "inside": 132,
+          "fraction": 1.0,
+          "percent": 100.0
+        }
+      }
+    },
+    "M1_pub_mm": {
+      "P_ERA5_minus_ET_PML": {
+        "months": 120,
+        "pearson_r": 0.9073439540812605,
+        "spearman_rho": 0.8324605875408012,
+        "mean_monthly_bias_mm": 2.4663671155170364,
+        "total_paired_bias_mm": 295.9640538620424,
+        "relative_total_bias_pct": 2.5549463769433345
+      },
+      "frozen_M0": {
+        "months": 132,
+        "pearson_r": 0.9199658850573833,
+        "spearman_rho": 0.8290452014839318,
+        "mean_monthly_bias_mm": 10.315598923416305,
+        "total_paired_bias_mm": 1361.6590578909527,
+        "relative_total_bias_pct": 12.10965947945828
+      },
+      "PIB_monthly_inflow_inclusion": {
+        "C0": {
+          "months": 132,
+          "inside": 70,
+          "fraction": 0.5303030303030303,
+          "percent": 53.03030303030303
+        },
+        "C1": {
+          "months": 132,
+          "inside": 70,
+          "fraction": 0.5303030303030303,
+          "percent": 53.03030303030303
+        },
+        "C2": {
+          "months": 132,
+          "inside": 70,
+          "fraction": 0.5303030303030303,
+          "percent": 53.03030303030303
+        }
+      }
+    },
+    "M2_pub_mm": {
+      "P_ERA5_minus_ET_PML": {
+        "months": 120,
+        "pearson_r": 0.8709496637459961,
+        "spearman_rho": 0.8009931245225361,
+        "mean_monthly_bias_mm": -12.205499385722849,
+        "total_paired_bias_mm": -1464.659926286744,
+        "relative_total_bias_pct": -12.643858344583759
+      },
+      "frozen_M0": {
+        "months": 132,
+        "pearson_r": 0.9186818279090181,
+        "spearman_rho": 0.83519694447778,
+        "mean_monthly_bias_mm": -4.260646702285981,
+        "total_paired_bias_mm": -562.4053647017499,
+        "relative_total_bias_pct": -5.001646643108626
+      },
+      "PIB_monthly_inflow_inclusion": {
+        "C0": {
+          "months": 132,
+          "inside": 68,
+          "fraction": 0.5151515151515151,
+          "percent": 51.515151515151516
+        },
+        "C1": {
+          "months": 132,
+          "inside": 68,
+          "fraction": 0.5151515151515151,
+          "percent": 51.515151515151516
+        },
+        "C2": {
+          "months": 132,
+          "inside": 68,
+          "fraction": 0.5151515151515151,
+          "percent": 51.515151515151516
+        }
+      }
+    },
+    "M3_pub_mm": {
+      "P_ERA5_minus_ET_PML": {
+        "months": 120,
+        "pearson_r": 0.86049680783154,
+        "spearman_rho": 0.7868463087714422,
+        "mean_monthly_bias_mm": -25.882492429970892,
+        "total_paired_bias_mm": -3105.899091596508,
+        "relative_total_bias_pct": -26.812058855380627
+      },
+      "frozen_M0": {
+        "months": 132,
+        "pearson_r": 0.9052239976632832,
+        "spearman_rho": 0.8620632079852648,
+        "mean_monthly_bias_mm": -17.08610803645466,
+        "total_paired_bias_mm": -2255.3662608120176,
+        "relative_total_bias_pct": -20.057676891743526
+      },
+      "PIB_monthly_inflow_inclusion": {
+        "C0": {
+          "months": 132,
+          "inside": 58,
+          "fraction": 0.4393939393939394,
+          "percent": 43.93939393939394
+        },
+        "C1": {
+          "months": 132,
+          "inside": 58,
+          "fraction": 0.4393939393939394,
+          "percent": 43.93939393939394
+        },
+        "C2": {
+          "months": 132,
+          "inside": 58,
+          "fraction": 0.4393939393939394,
+          "percent": 43.93939393939394
+        }
+      }
+    },
+    "M4_pub_mm": {
+      "P_ERA5_minus_ET_PML": {
+        "months": 120,
+        "pearson_r": 0.8325135503062491,
+        "spearman_rho": 0.7690603514132925,
+        "mean_monthly_bias_mm": -23.350602943730806,
+        "total_paired_bias_mm": -2802.0723532476986,
+        "relative_total_bias_pct": -24.189236880098985
+      },
+      "frozen_M0": {
+        "months": 132,
+        "pearson_r": 0.9202227829976863,
+        "spearman_rho": 0.8829342613995084,
+        "mean_monthly_bias_mm": -14.693482441567282,
+        "total_paired_bias_mm": -1939.5396822868806,
+        "relative_total_bias_pct": -17.248932442581943
+      },
+      "PIB_monthly_inflow_inclusion": {
+        "C0": {
+          "months": 132,
+          "inside": 73,
+          "fraction": 0.553030303030303,
+          "percent": 55.3030303030303
+        },
+        "C1": {
+          "months": 132,
+          "inside": 73,
+          "fraction": 0.553030303030303,
+          "percent": 55.3030303030303
+        },
+        "C2": {
+          "months": 132,
+          "inside": 73,
+          "fraction": 0.553030303030303,
+          "percent": 55.3030303030303
+        }
+      }
+    }
+  }
+}
