@@ -6,19 +6,15 @@ authors:
   - family-names: Wang
     given-names: Chenchen
     orcid: "https://orcid.org/0009-0005-4884-3861"
-version: "1.0.0"
+    affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+version: "1.0.1"
 date-released: "2026-12-04"
-license:
-  - MIT
-  - CC-BY-4.0
-references:
-  - type: report
-    authors:
-      - family-names: Wang
-        given-names: Chenchen
-        orcid: "https://orcid.org/0009-0005-4884-3861"
-    title: "From First Water Delivery to Auditable Natural Capital: Physical-Engineering Bounds, Transboundary Dependency, and Grey-Green Inflation"
-    year: 2026
-    version: "3.1"
-    doi: "10.5281/zenodo.24811804"
-    url: "https://doi.org/10.5281/zenodo.24811804"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/basin-water-supply-gep-replication"
+url: "https://doi.org/10.5281/zenodo.24811804"
+keywords:
+  - water supply
+  - natural capital accounting
+  - partial identification
+  - transboundary dependency
+  - grey-green infrastructure
