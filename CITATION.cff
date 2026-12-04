@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this release and the accompanying preprint when using the code or tables."
+type: software
+title: "Basin water-supply GEP replication"
+authors:
+  - family-names: Wang
+    given-names: Chenchen
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+version: "1.0.0"
+date-released: "2026-12-04"
+license:
+  - MIT
+  - CC-BY-4.0
+references:
+  - type: report
+    authors:
+      - family-names: Wang
+        given-names: Chenchen
+        orcid: "https://orcid.org/0009-0005-4884-3861"
+    title: "From First Water Delivery to Auditable Natural Capital: Physical-Engineering Bounds, Transboundary Dependency, and Grey-Green Inflation"
+    year: 2026
+    version: "3.1"
+    doi: "10.5281/zenodo.24811804"
+    url: "https://doi.org/10.5281/zenodo.24811804"
